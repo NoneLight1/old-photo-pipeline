@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Personal photos and outputs
+data/*
+!data/.gitkeep
+output/*
+!output/.gitkeep
+
+# Models (download separately)
+models/*
+!models/README.md
+
+# Model / archive files
+*.onnx
+*.pth
+*.pt
+*.zip
+
+# Tables and databases
+*.csv
+*.xlsx
+*.xls
+*.db
+*.sqlite
+*.sqlite3
+
+# Images (test assets are tracked explicitly)
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.webp
+!tests/assets/*.jpg
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.token
